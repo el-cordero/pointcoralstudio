@@ -1,0 +1,20 @@
+citHeader("Please cite the app and the pointcoral package:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "pointcoralstudio: Label and Check Coral Photoquadrats with the Mouse",
+  author = person("Elvin", "Cordero"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://el-cordero.github.io/pointcoral/articles/studio.html"
+)
+
+bibentry(
+  bibtype = "Manual",
+  title = "pointcoral: Local Point-Count Processing for Coral Photoquadrats",
+  author = person("Elvin", "Cordero"),
+  year = "2026",
+  note = "R package",
+  doi = "10.32614/CRAN.package.pointcoral",
+  url = "https://el-cordero.github.io/pointcoral/"
+)

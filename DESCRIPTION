@@ -1,0 +1,41 @@
+Package: pointcoralstudio
+Title: Label and Check Coral Photoquadrats with the Mouse
+Version: 0.1.0
+Authors@R:
+    person("Elvin", "Cordero", email = "elvin.cordero@seamountgeo.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0003-8025-283X"))
+Description: A point-and-click companion to the 'pointcoral' package for point
+    counts on coral reef photoquadrats. Import photos and points, label and
+    move points, outline and measure colonies, decide categories, check the
+    work, line up transect photos, and write results without writing code.
+    Every change is saved to a project folder that can also be used in a
+    script. The app is built with 'shiny' and runs on the user's own computer
+    without internet access.
+License: MIT + file LICENSE
+URL: https://el-cordero.github.io/pointcoral/articles/studio.html,
+    https://github.com/el-cordero/pointcoralstudio
+BugReports: https://github.com/el-cordero/pointcoralstudio/issues
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1)
+Imports:
+    cli,
+    dplyr,
+    later,
+    magick,
+    pointcoral (>= 0.3.0),
+    readr,
+    rlang,
+    shiny,
+    stats,
+    tibble,
+    tools,
+    utils
+Suggests:
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0

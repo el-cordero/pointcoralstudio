@@ -1,0 +1,4 @@
+Name: Open pointcoralstudio
+Description: Opens a window to label, check, and summarize photo points.
+Binding: open_studio
+Interactive: true
